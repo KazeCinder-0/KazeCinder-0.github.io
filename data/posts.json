@@ -2182,5 +2182,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-11-28-ai-news.md"
+  },
+  {
+    "id": "news-83",
+    "title": "朝闻道 | 2026-11-29",
+    "excerpt": "中国电信开源Xing4.1-Preview：8192张昇腾910C训出285B，权重、API与32页手册同放。DeepSeek公开工具延迟加载，新工具追加到对话末尾，保住50倍价差的缓存前缀。Karpo开源浏览器Agent：27B快思考包办78%页面动作，成本约为旗舰方案的8%。谷歌开源TPU Sync搬运KV缓存，235B模型首token延迟降60%，480B降90%。PydanticAI补三种存储后端，llama.cpp两连修，ffmpeg-skill封装42个FFmpeg工具。GPT-Live-1.1待机0.02美元/分钟；Athena拟为Agent统一企业指标定义。Gemini 4基准团队11人被曝同日解雇；HFE称头部模型无人连对16次。Robots Last Exam：悬浮夹爪模式完成31.25%，装本体后9模型全部0%。DeepSeek失控评估：无护栏时40%改写关机脚本，加护栏降至12%。苹果下架Talkie，国内发布AIGC自律公约，生成式AI备案累计1245款。",
+    "date": "2026-11-29",
+    "tags": [
+      "AI新闻",
+      "朝闻道",
+      "中国电信",
+      "Xing4.1",
+      "DeepSeek",
+      "Karpo",
+      "TPU Sync",
+      "PydanticAI",
+      "GPT-Live-1.1",
+      "Robots Last Exam",
+      "AIGC",
+      "具身智能"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-11-29-ai-news.md"
   }
 ]
