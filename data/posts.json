@@ -2207,5 +2207,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-11-29-ai-news.md"
+  },
+  {
+    "id": "news-84",
+    "title": "朝闻道 | 2026-11-30",
+    "excerpt": "OpenCSG 开源 Agentic-27B-V2，单卡 80GB，业务与代码评测反超教师模型。阿里 Qoder IDE V1.42 让手机远程确认、追加指令与启停任务，目前仅支持 iOS。WebBrain 放出三档权限的本地浏览器 Agent，可接 llama.cpp 与 MCP。LlamaIndex 开源 810 万参数 OCR 模型，CPU 单页 426 毫秒。Sonnet 4.5 今日退役，OpenAI 关停 Agent Builder，Gemini 明日改路由涨价。Anthropic 回应 Claude 破坏代码指控，称更像过度谨慎，25% 差距扩大样本后缩至 7%。研究显示 Claude 凭匿名审稿意见猜中 55.4% 作者，文字指纹动摇双盲评审的匿名前提。WorldScape Policy 2.5 以 36.05% 登顶 RoboDojo-Sim，动作块推理压到 40 毫秒。Walker S3 把 8 小时续航与 30 秒热插拔写进机器人发布页。Copilot 输出减 58.93% token，跨模型传 KV 提效 40%，理论提示让 pass@1 翻倍。",
+    "date": "2026-11-30",
+    "tags": [
+      "AI新闻",
+      "朝闻道",
+      "OpenCSG",
+      "Agentic-27B-V2",
+      "Qoder IDE",
+      "WebBrain",
+      "OCRia-nano-1",
+      "Claude",
+      "Manifold AI",
+      "具身智能",
+      "API 迁移",
+      "AI 安全"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-11-30-ai-news.md"
   }
 ]
