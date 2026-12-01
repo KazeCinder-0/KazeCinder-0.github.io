@@ -2232,5 +2232,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-11-30-ai-news.md"
+  },
+  {
+    "id": "news-85",
+    "title": "朝闻道 | 2026-12-01",
+    "excerpt": "Cursor 更名 Grok Build，智能体窗口提速 3 倍，12 月 7 日改用 @Build。GitHub 重构 Copilot 审查，8 审稿人上线 Max 档，关键 bug 检出 61.3%→66.2%。Claude Security 进 GitHub Action 阻断合并，Codex Cloud 开浏览器验收。AWS 发布 Quick Docs、Sheets、Slides，12 月起陆续预览。千问 Qwen-Audio-3.1-Live、火山 Seed Audio 1.5 上线，双工 83.65、配音 6 分钟。Ai2 开源 Olmicro 五档模型与 1707 个检查点，2.7B 用 5.27 万亿 token 追平 3B。Mistral 开源 1.24B Clipstral，IBM 开源每秒 18.49 页 Docling V2。Anthropic 推迟预训练至少 6 周、试行 14 天等待期，OpenAI 倡议能力上限。Bel-0 全同态加密跑大模型，慢 70 倍、贵 600 倍，演示共用密钥。中国管制腿式机器人，12 月 29 日实施；伦理指引要求人类最终控制。",
+    "date": "2026-12-01",
+    "tags": [
+      "AI新闻",
+      "Grok Build",
+      "Copilot",
+      "Claude Security",
+      "AWS Quick",
+      "全双工语音",
+      "Olmicro",
+      "开源模型",
+      "AI安全",
+      "出口管制",
+      "具身智能",
+      "同态加密"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-01-ai-news.md"
   }
 ]
