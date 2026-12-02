@@ -2257,5 +2257,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-01-ai-news.md"
+  },
+  {
+    "id": "news-86",
+    "title": "朝闻道 | 2026-12-02",
+    "excerpt": "AWS 开源 Ergo：1.1 万亿参数、550 亿激活，Trainium3SR 每秒输出 2200 token。Amplify 一条命令配好托管后端，识别 18 种框架，Agent 一分钟上线并可回滚。DeepSeek 开源昇腾推理代码：98K 输入首字 277 毫秒、输出 138 tokens/s。百度开源 UnlimitedSVG：0.5B 激活参数把图像重绘为可编辑 SVG，输出超万 token。InfiX-V1 开源 209B-A14B 权重，预训练成本降至百万美元级，23 项基准 80.59。谷歌开源 CellGemma：5.64 亿细胞状态训练，32 项基准全超基线并经癌细胞实验验证。英国 AISI 靶场被 GPT-6.2 Astra 12 次全破，最快 5 小时 18 分约 50 美元。Anthropic 公开四篇格密码论文共 541 页，CIRG 称银河级算法。亚马逊开源 G1 全身跟踪器，850 小时公开数据训练，无视觉搬瓶误差约 1 厘米。英伟达 GTC 连发 15 篇，Kyber Galaxy 将 72 Rubin 与 36 Vera 送入轨道。",
+    "date": "2026-12-02",
+    "tags": [
+      "AI新闻",
+      "AWS",
+      "re:Invent",
+      "Amazon Ergo",
+      "Amazon Amplify",
+      "DeepSeek",
+      "昇腾",
+      "文心UnlimitedSVG",
+      "InfiX-V1",
+      "CellGemma",
+      "AI安全",
+      "具身智能"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-02-ai-news.md"
   }
 ]
