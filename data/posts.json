@@ -2282,5 +2282,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-02-ai-news.md"
+  },
+  {
+    "id": "news-87",
+    "title": "朝闻道 | 2026-12-03",
+    "excerpt": "OpenAI发布GPT-6.2 Cyber，API、Codex与Bedrock可申请早期访问，AWS安全额度最高2500万美元；谷歌Gemini 4 Live首音延迟0.39秒，翻译覆盖70多种语言并进入Live API；ChatGPT Plus全球开放Dots，超1万个插件加云端电脑持续跟进任务；阿里Qoder上线QBot多Bot云端团队与Forge，交付率36%升至65%；微信开源WePM端侧模型，2B/4B一套8GB权重兼顾检索问答决策，内存降61.9%；Ai2开源MolmoWeb 2，27B网页Agent在Online-Mind2Web达75.3%、Odysseys达46.0%；Astral的ty 1.0转正，OpenAI内部类型检查快24倍、峰值内存降73%；Claude Code 2.1.335加入Linux桌面端与harness-audit，旧脚手架可获diff建议；智谱GLM-5.4按量API上线，8/28/2元沿袭上代，1M上下文并登陆Mistral Cloud；小米U1用多视角编辑增广真机数据，未见环境成功率从11.1%升至82.2%。",
+    "date": "2026-12-03",
+    "tags": [
+      "AI新闻",
+      "OpenAI",
+      "GPT-6.2 Cyber",
+      "Gemini 4 Live",
+      "ChatGPT Dots",
+      "Qoder QBot",
+      "微信WePM",
+      "MolmoWeb 2",
+      "ty 1.0",
+      "Claude Code",
+      "GLM-5.4",
+      "具身智能"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-03-ai-news.md"
   }
 ]
