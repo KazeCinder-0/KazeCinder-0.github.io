@@ -2307,5 +2307,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-03-ai-news.md"
+  },
+  {
+    "id": "news-88",
+    "title": "朝闻道 | 2026-12-04",
+    "excerpt": "MiniMax M4 上线 API：2.74T 参数、100 万上下文，昇腾吞吐三倍于 GB300，权重待发。Claude Managed Agents 进 Bedrock 公测：AWS 管循环、工具留客户账号，不额外收费。Ai2 开源 Molmo 3 的 4B/8B 权重与代码，Depth-Eval 83.0 领先 Gemini。MedGemma 2 开放 26B MoE 与 4—5GB 手机端 E4B，可查病历算评分。Salesforce 开源 31.4B 语音模型 SOV-Omni-1-Mini，Apache 2.0 可单卡跑。Gemini API 预览中途改系统指令与工具开关，旧轮次保持缓存，新指令与原提示同权。ChatGPT 接入 Figma 实时画布，选中元素即成上下文，团队可在对话里改画框。TRAE 匿名模型 Kuka-T 个人版限免两周：每日 0 积分，付费仅改排队优先级。DeepSeek 风险政策设 L1/L2/L3 开源闸门，无护栏评测加不少于 7 人伦理委员会把关。腾讯开源 Apexio：Sys2 token 每分钟降约 74%，30 分钟连续 3/3 成功。",
+    "date": "2026-12-04",
+    "tags": [
+      "AI新闻",
+      "MiniMax",
+      "M4",
+      "Molmo 3",
+      "MedGemma 2",
+      "Claude Managed Agents",
+      "Salesforce",
+      "Gemini API",
+      "Figma",
+      "DeepSeek",
+      "TRAE",
+      "具身智能"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-04-ai-news.md"
   }
 ]
