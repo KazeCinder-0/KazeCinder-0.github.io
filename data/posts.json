@@ -2332,5 +2332,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-04-ai-news.md"
+  },
+  {
+    "id": "news-89",
+    "title": "朝闻道 | 2026-12-08",
+    "excerpt": "Cohere 开源 Transcribe 2 与 Nano，20 亿/4.5 亿参数，英语 WER 4.39%，Apache 2.0。生数开放 Vidu S3 权重，Avatar/Editing 实时 1080p，许可排除美欧英韩。Copilot Fusion Max 以 60 分登顶编程智能体榜，每任务 4.13 美元，成本降 67%。Devin 红队集群攻击线上系统并开修复 PR，2027 年 1 月前每组织免费测一次。OpenAI、微软、英伟达与 Notion 联署上下文互通，复用 Skills 与插件但不带走记忆。Cursor 云端智能体支持多人引导，Slack 里 @Build，谁操控谁付费。地瓜机器人开源 Moss 引擎，发布 16 至 100 TOPS 旭日 7 系列芯片。英伟达 NeurIPS 开放 Sigma、Cascade 与 STRATA，气候模拟能耗降约 50 倍。Meta 将 Muse 开放给欧盟成年人，隔离云电脑执行任务，敏感操作仍需批准。Claude Code 自动反馈草稿引发 Token 争议，HN 491 分，可在配置中关闭。",
+    "date": "2026-12-08",
+    "tags": [
+      "AI新闻",
+      "Cohere",
+      "Vidu S3",
+      "Copilot Fusion",
+      "Devin",
+      "智能体互通",
+      "Cursor",
+      "地瓜机器人",
+      "NVIDIA",
+      "Meta Muse",
+      "语音识别",
+      "开源模型"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-08-ai-news.md"
   }
 ]
