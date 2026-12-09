@@ -2357,5 +2357,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-08-ai-news.md"
+  },
+  {
+    "id": "news-90",
+    "title": "朝闻道 | 2026-12-09",
+    "excerpt": "谷歌发布 Nano Banana 3，图像可拆图层并输出可编辑 SVG，放大至 8K。Meta Muse Ember 1.1 上线，12 月 15 日前免费，此后输入每百万 Token 0.07 美元、输出 0.35 美元，取消长上下文溢价。亚马逊推出 Trainium3SR，SRAM 接管解码让 Ergo 达 2200 Token 每秒。Canva 单一智能体 Cora 替换十几个助手，自称成本降九成。阿里 HappyWan 一次直出 45 秒视频、支持 70 组参考，720P 每秒 0.6 元。千寻开源 Spirit v1.8，500 小时数据优于上一代 5000 小时，零样本成功率 40.4%。蚂蚁开源 LingDT-Decision-Fast-1.0，79 亿参数专做路由与抽取。Anthropic 禁止用 Claude 破解广泛使用的密码技术，预计影响不到 0.006% 的 Opus 会话。欧盟首次将 AWS 与 Azure 列为 DMA 云守门人，合规期 6 个月。Generalist 的 GEN-1.6 开放早期体验，称预训练仅 1 天、算力为上一代 1.4%。",
+    "date": "2026-12-09",
+    "tags": [
+      "AI新闻",
+      "Nano Banana 3",
+      "Muse Ember 1.1",
+      "Trainium3SR",
+      "Canva Cora",
+      "HappyWan",
+      "Spirit v1.8",
+      "LingDT",
+      "Anthropic",
+      "欧盟DMA",
+      "GEN-1.6",
+      "开源模型"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-09-ai-news.md"
   }
 ]
