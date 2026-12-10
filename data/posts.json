@@ -2382,5 +2382,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-09-ai-news.md"
+  },
+  {
+    "id": "news-91",
+    "title": "朝闻道 | 2026-12-10",
+    "excerpt": "谷歌全球开放企业Gemini智能体，Minis有独立邮箱，即日可选Claude 5.5，OpenAI下周预览。Midjourney V9成默认版：边输入边出图，4K放大到4096像素，新增--thinking思考模式。Ideogram 4.6 Dev开放93亿参数权重，单卡24GB可跑，商用限年收入100万美元以下。腾讯混元3.0把拓扑压到15秒，图片或高模直出四边面中低模，面数上限升至6万。OpenAI小范围测试Dot替用户打电话并声明AI身份，Codex TUI已合入默认关闭的入口。OpenAI推理报告称单次请求中位数0.33瓦时、现场用水0.002毫升，均值被长任务拉高。TRACE Act拟让Hugging Face、GitHub核验模型上传下载者身份，法案文本尚未公开。信通院方升评测132次覆盖30余模型，Claude Fable 5.2居首，MiniMax M4为前十唯一国产。Windows工具fastsh以常驻shell省去重复进程，作者自测提速2.9倍，尚无独立复现。Code Any Shape用4B模型把图片变成可改参数的Blender程序，单物体约0.0027美元。",
+    "date": "2026-12-10",
+    "tags": [
+      "AI新闻",
+      "Gemini智能体",
+      "Google Workspace",
+      "Midjourney V9",
+      "Ideogram 4.6 Dev",
+      "腾讯混元3D",
+      "OpenAI Dots",
+      "AI能耗",
+      "TRACE Act",
+      "信通院方升",
+      "MCP工具",
+      "开源3D生成"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-10-ai-news.md"
   }
 ]
