@@ -2407,5 +2407,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-10-ai-news.md"
+  },
+  {
+    "id": "news-92",
+    "title": "朝闻道 | 2026-12-11",
+    "excerpt": "Claude Duet 取消候补，150 多国订阅用户用上主动工作智能体，审批降约三分之一。谷歌 Gemini Transcribe 双模型上线，8 小时录音一次转完，实时字错误率 2.6%。Amazon 开源 NeptuneMemory，把智能体长期记忆做成 MCP 服务器存自有 AWS 账号。GitHub 同日让 Copilot 图像生成转正、Desktop 4.0 按账号提交、自动拆提交。Claude Explore 公测，Artifacts 小应用免登录浏览，一键复制再改，企业版默认关闭。昆仑万维天工配音台打通 38 种语言译制到成片，价格低至每分钟 2 元。网易 LobsterAI 3.0 换用 DeepSeek Harness，官方称提速 64%、Token 降 21.8%。小米 AI 眼镜 Pro 以 2799 元带来眼动追踪、4K 录制和 16 小时续航。DeepMind 发布 AlphaFold Kinome，开放六物种逾 1.5 亿条激酶预测供非商业研究。谷歌 SynthID Detector 兼查水印与 C2PA 凭证，Verify AI API 对图片正式可用。",
+    "date": "2026-12-11",
+    "tags": [
+      "AI新闻",
+      "Claude Duet",
+      "Gemini Transcribe",
+      "NeptuneMemory",
+      "GitHub Copilot",
+      "Claude Explore",
+      "昆仑万维",
+      "网易LobsterAI",
+      "小米AI眼镜",
+      "AlphaFold Kinome",
+      "SynthID",
+      "智能体"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-11-ai-news.md"
   }
 ]
