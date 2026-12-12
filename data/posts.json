@@ -2432,5 +2432,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-11-ai-news.md"
+  },
+  {
+    "id": "news-93",
+    "title": "朝闻道 | 2026-12-12",
+    "excerpt": "OpenAI 发布 GPT-6.3 Astra，API 不涨价、额度翻三倍，持久模式单次最长 24 小时。Mozilla 用 GPT-6 Cyber 三周找出 146 个 Firefox 漏洞，17 个高危。MiniMax 开放内部模型 MIM 小范围内测，公开版 M4 限制的前沿能力保留其中。宇树开源 RobotSkills，SKILL.md 接入 Codex 即可驱机器人，发布时 10 技能。Meta 发布 PSIVal，37 个跨月场景中最强模型平均通过 27.6%，五次全过仅 5.4%。MCP Servers v2.8.0 修复 fetch 解压无限读与 filesystem 只读目录绕过。加州签署 N-16-26 行政令，筹备停机指引、RSI 披露指标与 72 小时加密升级。闲鱼禁售六类 AI 商品，境内外 API Key、Token 额度与中转站全部纳入治理。MatterGen2 生成最多 100 原子材料，训练数据 3.8 倍、速度快近 70 倍。Cloudflare 开源 Rust 推理引擎 Infire，prefill 快 44%、decode 快 14%。",
+    "date": "2026-12-12",
+    "tags": [
+      "AI新闻",
+      "GPT-6.3 Astra",
+      "OpenAI",
+      "Mozilla",
+      "MiniMax MIM",
+      "Unitree RobotSkills",
+      "Meta PSIVal",
+      "MCP Servers",
+      "加州AI行政令",
+      "闲鱼AI治理",
+      "MatterGen2",
+      "Cloudflare Infire"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-12-ai-news.md"
   }
 ]
