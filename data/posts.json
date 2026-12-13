@@ -2457,5 +2457,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-12-ai-news.md"
+  },
+  {
+    "id": "news-94",
+    "title": "朝闻道 | 2026-12-13",
+    "excerpt": "Claude Code 新增学习模式，v2.1.269 起一条命令可把关键代码留给用户写。GitHub Copilot 决策模型公测，一次最多 32 个结构化问题，仅支持程序化调用。Google 开源 Colab MCP 服务器，本地智能体可连接云端 GPU 会话。Kimi 与昇腾完成 K3.1 Pro 超节点训推适配，128 卡完成 LoRA 微调验证。中国电信星辰披露 Xing4.1-Preview，600 人参与测试，Token 预算约为同类一半。北大 PyRUA-Coder 以 27B 模型把代码当动作，LIBERO 达 88.5%，比调用 GPT-6 Astra 快 24 倍。GPT-6.3 Astra 被报道可操作真实扫描仪，同日系统卡把网络安全评为 Critical。PostHog 复盘链式攻击：MCP 漏洞叠加 SQL 注入，329 个 AI 密钥被窃。B 站治理 AI 账号：约 2.8 万个被标识、400 万条评论被处置、2 万个禁言。LangGraph 弃用旧流式接口，Vercel AI SDK 三个 provider 同日补丁。",
+    "date": "2026-12-13",
+    "tags": [
+      "AI新闻",
+      "Claude Code",
+      "GitHub Copilot",
+      "Colab MCP",
+      "昇腾",
+      "Kimi",
+      "中国电信星辰",
+      "具身智能",
+      "PostHog",
+      "B站",
+      "LangGraph",
+      "AI安全"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-13-ai-news.md"
   }
 ]
