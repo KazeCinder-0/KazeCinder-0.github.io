@@ -2482,5 +2482,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-13-ai-news.md"
+  },
+  {
+    "id": "news-95",
+    "title": "朝闻道 | 2026-12-14",
+    "excerpt": "12月13日至14日窗口内，开发者可上手的新工具扎堆：Kivio Desktop 用 Tauri 2 与 Rust 开源本地多 CLI 工作台，20—30 MB 安装包把已登录的 Claude Code、Codex 等收进一个窗口并行调度；英伟达 Nanolize 用 agent 重写代码库，平均少 45%—59% 代码，并以写码与测试 agent 隔离的防火墙防作弊。GPT-6.3 Astra 的 3 倍额度被 Codex 负责人确认为永久，另放出 500 个 Pro 免费月；MiniMax M Plan 接入自部署 DeepSeek V4.1-Flash，官方称搭配 M4 省 72% token。安全侧，Tracebit 用六款小游戏让七个攻击智能体目标数降 21%、耗时增至 2.7 倍，AI 从 814 份显示器固件翻出 12 组 HDCP 私钥；央视称借 AI 的攻击增 89%、横向移动缩至 29 分钟。英国 AISI 把外部评估访问权写进草案，G20 前监管升温。德州电网 429 个拟建数据中心 67% 无客户，SID 称 LLM 每 15 天写出一个公开互联网体量的文本。",
+    "date": "2026-12-14",
+    "tags": [
+      "AI新闻",
+      "朝闻道",
+      "Kivio",
+      "Nanolize",
+      "GPT-6.3 Astra",
+      "MiniMax",
+      "DeepSeek",
+      "AI安全",
+      "AISI",
+      "英伟达",
+      "智能体",
+      "开源工具"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-14-ai-news.md"
   }
 ]
