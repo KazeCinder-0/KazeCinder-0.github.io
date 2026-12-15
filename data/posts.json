@@ -2507,5 +2507,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-14-ai-news.md"
+  },
+  {
+    "id": "news-96",
+    "title": "朝闻道 | 2026-12-15",
+    "excerpt": "OpenAI 上线 Skydive，Mac 端语音操控桌面提速 17—26 倍，OSWorld 单任务从 11 分钟压到 2 分钟。DeepSeek 发布 V4.1-Flash-1214，MIT 权重、763B 参数，昇腾 950DT 联合训练，跑分大涨且 API 不涨价。谷歌免费开放 Gemini Agent，四国用户可用一条对话管邮件日程，挂断后 Live 仍在后台干活。可灵 Kling 4.5 Preview 一次直出 45 秒，1.6 万 token 剧本输入，480p 样片模式先试错。字节 Seed3D 3.0 上线即梦，4K 几何与 8K 纹理，零件级精修后还能装回原位。千问办公上线应用与开放平台，首批 20 余款 SaaS 进场，Agent SDK 同步开放。Claude 测试自然语言生成手机小组件，关掉 App 后每 15—60 分钟自动刷新。美团页问浏览器接入 Codex CLI，指定文件夹即可让 AI 处理本地任务。Grok Bot 能搭完应用连托管、数据库和登录一起交付。Antigravity CLI 被曝写放大，25 MB 日志 3.5 小时写盘 287 GB。",
+    "date": "2026-12-15",
+    "tags": [
+      "AI新闻",
+      "朝闻道",
+      "OpenAI",
+      "Skydive",
+      "DeepSeek",
+      "Gemini Agent",
+      "可灵",
+      "Seed3D",
+      "千问办公",
+      "Claude",
+      "Grok Bot",
+      "智能体工具"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-15-ai-news.md"
   }
 ]
