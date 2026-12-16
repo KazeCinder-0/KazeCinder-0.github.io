@@ -2532,5 +2532,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-15-ai-news.md"
+  },
+  {
+    "id": "news-97",
+    "title": "朝闻道 | 2026-12-16",
+    "excerpt": "朝闻道 2026-12-16：Claude Code 开放双向语音公测，审批仍须手点；Sakana AI 以 Apache 2.0 开源 Sakana Code 引擎与 CLI，Fugu Max v2 每百万 token 1 美元；腾讯 CodeBuddy 更名 WorkBuddy Code 5.0，输入 Token 降 46.2%；英伟达开放 80 亿参数决策模型 Nemotron 3.5 Decision，单决策中位 18 毫秒；Hugging Face 的 Diffusers.js 用 WebGPU 在浏览器本地生成；谷歌 Lyria 4 可生成 5 分钟音乐、分轨编辑，接入 Gemini API；Google Cloud Agents CLI 让 LangGraph 与 Claude Agent SDK 共用部署命令；OpenAI 取消 ChatGPT 的 Work 标签页，ChatGPT 与 Codex 额度共享；AI 代理借 IIS 漏洞 13 小时攻入 81 台美国政府服务器；OpenAI 公开动态奇异机器编程，GPT-6 Cyber 在 NGINX 漏洞上全部打穿。",
+    "date": "2026-12-16",
+    "tags": [
+      "AI新闻",
+      "朝闻道",
+      "Claude Code",
+      "Sakana AI",
+      "WorkBuddy Code",
+      "Nemotron",
+      "Diffusers.js",
+      "Lyria 4",
+      "Agents CLI",
+      "OpenAI",
+      "AI安全",
+      "世界模型"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-16-ai-news.md"
   }
 ]
