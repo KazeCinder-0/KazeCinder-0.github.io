@@ -2582,5 +2582,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-17-ai-news.md"
+  },
+  {
+    "id": "news-99",
+    "title": "朝闻道 | 2026-12-18",
+    "excerpt": "本期覆盖 2026-12-17 09:00 至 12-18 09:00 的十条热点：Mistral 发布 5 系列 Nano（950 亿/70 亿激活）与 Flash（4220 亿/240 亿激活）开放权重预览，Flash 每百万输入 0.21 美元；Meta 的 Muse Video 2 支持 4—30 秒 720p 音画同步、每秒 0.08 美元，并开放每小时 1.41 美元的 Muse Realtime Voice；Anthropic 上线 Claude 一键登录与 Rust SDK 公测；Cohere 推出企业编码平台 North Code；GitHub Copilot 桌面版默认开启 MCP Apps；谷歌 LiteRT 新增三条桌面加速后端，Gemma 4 在 RTX 上快 1.6 倍；腾讯 Hy Image 3.5 正式版 2K 图 0.20 元一张；Hugging Face 开源 SmolSwarm，4 个 9B 智能体用少 4.8 倍 token 超过 16 个基座智能体；Redis 供应链事件暴露签名私钥与 AI Token，建议固定 12 月 14 日前版本。",
+    "date": "2026-12-18",
+    "tags": [
+      "AI新闻",
+      "Mistral 5",
+      "Muse Video 2",
+      "Muse Realtime Voice",
+      "Claude 登录",
+      "Cohere North Code",
+      "GitHub Copilot",
+      "MCP Apps",
+      "LiteRT",
+      "Hy Image 3.5",
+      "SmolSwarm",
+      "Redis 安全"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-18-ai-news.md"
   }
 ]
