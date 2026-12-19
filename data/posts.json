@@ -2607,5 +2607,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-18-ai-news.md"
+  },
+  {
+    "id": "news-100",
+    "title": "朝闻道 | 2026-12-19",
+    "excerpt": "窗口 12-18 09:00—12-19 09:00。Google 发布 Gemini Helium，每百万 token 1.5/7.5 美元、100 万上下文，默认少吐 40% token；OpenAI 推出 GPT-Live-1.2，全双工视频进 API，41 音色/11 语言；Meta 以 Apache 2.0 开放 30B Muse Glimmer 1.5，32GB 装 100 万 token；Perplexity for Engineering 工具 42→12 个，AA 编程榜 60.2 分；MCP v2.9.0 修复 filesystem 平方读取与 git ext:: 泄露；Anthropic 开源 Rattle，证明到 x86 字节；Thinking Machines 开放 410B/11.6B Inkling Interaction 试玩；火山 Managed Agents 付费用户超 1 万、单日调用破 200 万；OpenAI 拆解 Intelligent UI 编译器与沙箱；Skydive 登陆 Windows，Plus 每周免费 1 小时至 1 月 2 日。",
+    "date": "2026-12-19",
+    "tags": [
+      "AI新闻",
+      "Gemini Helium",
+      "GPT-Live-1.2",
+      "Muse Glimmer 1.5",
+      "Perplexity",
+      "MCP",
+      "Rattle",
+      "Inkling Interaction",
+      "火山引擎",
+      "Intelligent UI",
+      "Skydive",
+      "智能体"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-19-ai-news.md"
   }
 ]
