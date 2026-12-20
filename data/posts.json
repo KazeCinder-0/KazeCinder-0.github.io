@@ -2632,5 +2632,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-19-ai-news.md"
+  },
+  {
+    "id": "news-101",
+    "title": "朝闻道 | 2026-12-20",
+    "excerpt": "本期聚焦智能体工程与治理：Prime Intellect 以 MIT 开放 284B/13B 激活的 INTELLECT-4；NVIDIA Cascade-3 训练 30B/3B 编码模型，Terminal-Bench 2.1 自测 85.3；Thinking Machines 的 20 任务 TinkerBench 中 Astra 得 31.4，开源权重智能体 40% 运行交出更差 checkpoint；Anthropic 宣布下一代 Opus 拦截预训练五类研究、内部模型豁免；OpenAI 自曝 Codex 决策 7 个月涨 16 倍、研究员答对率仅 51%；其与 Etched 让模型 28 小时把陌生芯片内核优化到 roofline 97%；SafeDep 披露一个 PR 攻击窃取 Gemini CLI 等 9 个项目密钥；Celeris 1.1 Decision 以 61 毫秒、0.004 美元/百万输入 token 上线；北京人形启动 5 年 30 亿元共生计划并发布千小时级天轶 3.0；九部门印发人形机器人标准指南，目标 2028 年前完成至少 100 项关键标准。",
+    "date": "2026-12-20",
+    "tags": [
+      "AI新闻",
+      "INTELLECT-4",
+      "Cascade-3",
+      "TinkerBench",
+      "Anthropic",
+      "OpenAI",
+      "Celeris",
+      "智能体安全",
+      "具身智能",
+      "人形机器人标准",
+      "开源模型",
+      "开发者工具"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-20-ai-news.md"
   }
 ]
