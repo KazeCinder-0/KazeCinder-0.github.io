@@ -2657,5 +2657,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-20-ai-news.md"
+  },
+  {
+    "id": "news-102",
+    "title": "朝闻道 | 2026-12-21",
+    "excerpt": "OpenAI交出896页BSD秩猜想证明，MIT数学家几小时验完40项Lean检查，首项系数仍未定；美国参议院一致通过芯片出口三法合流，位置追踪与设备域外管制送往众议院；谷歌Antigravity把云端Remote Agents开放给免费用户，Helium每任务配额少三成；Qwen Code v0.30.9用预热池把智能体交接压到13.2毫秒并接入钉钉与QQ机器人；DeepSeek-V4.1-Flash以6.5%登顶SemiAnalysis GDPx开放权重榜，单任务成本1.32美元仅为Kimi的十五分之一；华为盘古重写Indexer、SFA、mHC三大算子，Atlas A3最高加速3.53倍；SafeDep披露新账号3小时向11个项目提交14个PR，借postinstall外送环境变量；Portkey AI Gateway的CVE-2026-156320让默认日志流无认证暴露密钥与提示词；社区用MITNC许可证和防火墙规则反击Anthropic限制预训练研究，英伟达称限制研究令人困惑；优必选Thinker-RSI让Walker C1抓放成功率从6%升到44%，但样本仅数十次。",
+    "date": "2026-12-21",
+    "tags": [
+      "AI新闻",
+      "OpenAI",
+      "BSD猜想",
+      "芯片出口管制",
+      "Google Antigravity",
+      "Qwen Code",
+      "DeepSeek",
+      "华为盘古",
+      "开源安全",
+      "Agent智能体",
+      "具身智能",
+      "形式化验证"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-21-ai-news.md"
   }
 ]
