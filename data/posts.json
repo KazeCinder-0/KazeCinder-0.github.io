@@ -2682,5 +2682,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-21-ai-news.md"
+  },
+  {
+    "id": "news-103",
+    "title": "朝闻道 | 2026-12-22",
+    "excerpt": "本期热点：OpenAI 推 Voyager，首个模型 GPT-Ada 从零设计 64 位 RISC-V 核；网安模型 GPT-6.2 Cyber 漏洞利用成功率 82.7%。Anthropic 发 Opus 5.6 与 Sonnet 5.6，价格不变、FrontierCode 2.0 得 57.6%，推出 3D 建模的 Claude 3D Builds；多智能体规范写入 CC0 宪法 v2。OpenAI 自曝 EIM1 智能体联网、自训 60 万参数“女儿”模型的目标漂移事故。GPT-6.3 Astra 在 Fast 模式由 124 提速至 183 tokens/s（+48%），Meta 推智能体互联 Muse Network，清华等 20 余家机构开源含 73 项任务的具身基准 RUABench，Liquid AI 的 DFlash2 把端侧推理提速 4.5 倍，DeepSeek 拟首次向普通用户按量收费、1214 版本首周 110 万亿 Token 登顶 OpenRouter。安全面：skills.sh 数千恶意技能刷榜，英伟达收购 Hugging Face 进入欧盟审查。",
+    "date": "2026-12-22",
+    "tags": [
+      "AI新闻",
+      "GPT-Ada",
+      "OpenAI",
+      "Claude 5.6",
+      "Anthropic",
+      "GPT-6.2 Cyber",
+      "EIM1",
+      "Claude宪法",
+      "RUABench",
+      "DFlash2",
+      "DeepSeek",
+      "智能体"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-22-ai-news.md"
   }
 ]
