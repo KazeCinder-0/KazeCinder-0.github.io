@@ -2707,5 +2707,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-22-ai-news.md"
+  },
+  {
+    "id": "news-104",
+    "title": "朝闻道 | 2026-12-23",
+    "excerpt": "朝闻道 2026-12-23：月之暗面首个 Flash 模型 Kimi K3.2 Flash 上线 Kimi Work 与 Kimi Code，1M 上下文、图像视频输入，每百万输入 0.30 美元、输出 1.20 美元、缓存 0.006 美元；METR 驻场评估 Anthropic 智能体管控，861 条精细模拟攻击 85% 绕过实时阻断，仅 17 条进人工且 0 条标记；谷歌 DeepMind 实时安全监督令提示注入减少近 3 倍，已推送 Antigravity Auto；Anthropic Messages API 上线 Resumable Messages 测试版，24 小时令牌续写截断回复；Zyphra 以 Apache 2.0 开源 610 亿/39 亿激活的 ZONOS3-Small，APUS 开源 1000 万上下文决策模型 Reflex 4；OpenAI 安全案例覆盖所有推理研究，9—11 月至少 41 次停输出；腾讯混元 Hy World 3 生成可编辑 3D 世界，Devin 登陆 iPhone/iPad，Claude artifacts 开放摄像头与麦克风。",
+    "date": "2026-12-23",
+    "tags": [
+      "AI新闻",
+      "Kimi K3.2 Flash",
+      "月之暗面",
+      "METR",
+      "Anthropic",
+      "Google DeepMind",
+      "Resumable Messages",
+      "ZONOS3-Small",
+      "Reflex 4",
+      "OpenAI",
+      "腾讯混元",
+      "Devin"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-23-ai-news.md"
   }
 ]
