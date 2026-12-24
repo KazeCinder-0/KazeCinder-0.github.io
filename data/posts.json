@@ -2732,5 +2732,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-23-ai-news.md"
+  },
+  {
+    "id": "news-105",
+    "title": "朝闻道 | 2026-12-24",
+    "excerpt": "朝闻道 2026-12-24：智谱开放 754B 的 GLM-5.4 权重，78 层跑出 106 层深度、780 GB、vLLM 与 SGLang 当日支持；面壁发布 35B-A3B 全双工智能体 MiniCPM-o 5.5 与 AgentCPM，端侧显存降 82%；商汤开源 SenseNova Decision 4B，文本决策 41 毫秒、8-bit 占 6.2 GB；Codex CLI 0.180.0 新增 --effort 与 MCP 任务进度，Claude Code 2.1.357 同步维护；OpenRouter 的 Verified ZDR 季度稽核 1436 个端点；AWS 用 Dogwood 写跨时间策略，Zuora 借生产轨迹把 Qwen3.6-27B 的 P2 召回提到 93.3%；Anthropic OSS Scanner 发 85077 份报告、已修 21337 个问题；Cloudflare 应急求助涨 3000%；奥特曼提议联邦 AI 机构设能力上限；上海 OPC 词元补贴每月最高 5000 元，CNNIC 称生成式 AI 用户达 7.11 亿。",
+    "date": "2026-12-24",
+    "tags": [
+      "AI新闻",
+      "GLM-5.4",
+      "智谱",
+      "Loop Transformer",
+      "MiniCPM-o 5.5",
+      "SenseNova Decision 4B",
+      "Codex CLI",
+      "OpenRouter",
+      "Bedrock AgentCore",
+      "OSS Scanner",
+      "Cloudflare",
+      "OPC词元补贴"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-24-ai-news.md"
   }
 ]
