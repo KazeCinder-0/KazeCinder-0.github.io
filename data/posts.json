@@ -2757,5 +2757,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-24-ai-news.md"
+  },
+  {
+    "id": "news-106",
+    "title": "朝闻道 | 2026-12-25",
+    "excerpt": "朝闻道 2026-12-25：腾讯混元开源 Hy4.1 flash，OSWorld 2.1 达 74.9%、提速 25%、Token 减 30% 以上，价格不变；OpenAI Agents SDK v0.30.0 新增 RunInputQueue 实时纠偏与 24h 可续传推理；Qwen Code v0.31.1 上线 NAT Worker 网关与持久化 Goal Stages；Charm Crush v1.2.0 以 227 项变更原生支持 ACP；Mistral Vibe 不改权重令 Nano 涨 11 分至 42、Flash 升至 47；DeepSeek Harness v0.4.0-alpha.1 引入辅助模型与多目录工作区，v3 存储域升级前需备份；Artificial Analysis 实测 Gemini Helium 得 50 分、成本降 2.6 倍但代码库问答回落 9 分；OpenAI 预置三个只读工程智能体；荷兰法院裁定 Meta 智能眼镜停售，日罚 10 万欧元、上限 1000 万欧元；摩尔线程预热 MDC 2026 十万卡集群。",
+    "date": "2026-12-25",
+    "tags": [
+      "AI新闻",
+      "Hy4.1 flash",
+      "腾讯混元",
+      "OpenAI Agents SDK",
+      "Qwen Code",
+      "Crush ACP",
+      "Mistral Vibe",
+      "DeepSeek Harness",
+      "Gemini Helium",
+      "Artificial Analysis",
+      "Meta智能眼镜",
+      "摩尔线程"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-25-ai-news.md"
   }
 ]
