@@ -2782,5 +2782,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-25-ai-news.md"
+  },
+  {
+    "id": "news-107",
+    "title": "朝闻道 | 2026-12-26",
+    "excerpt": "朝闻道 2026-12-26：蚂蚁百灵开源 Ling-3.3-flash，560B/25B 激活、1M 上下文、MIT，AA 指数 30→41；vLLM v0.36.0 含 1055 次提交，新增 Anthropic Messages 前端与 FP8-KV；英伟达开源 nano-code2video 与 nano-skill，515 智能体 33 小时、62.8 亿 token 耗资 4518.60 美元，技能降本 53.2%；阿里 HappyShrimp 2.0 开放 API，最长 10 分钟、0.2 元/首；腾讯云 Agent Runtime 60 毫秒启动、异构每分钟 16 万沙箱；OpenAI Codex 圣诞双重置落地；范式智能开源 4B Phai-E1，潜界科技开源 Versal 三档权重；马斯克披露 3.6T 循环模型 22 万块 GB300 约 20 天训完、Grok 4.8 改用 1.8T 循环版；5 万次 rollout 审计 20 个 Agent 基准仅 5 个达标；微软曝光 30 美元 AI 网攻账本，PaperCut 遭 AI 串连漏洞在野攻击。",
+    "date": "2026-12-26",
+    "tags": [
+      "AI新闻",
+      "Ling-3.3-flash",
+      "vLLM",
+      "nano-code2video",
+      "HappyShrimp",
+      "Agent Runtime",
+      "Codex",
+      "Phai-E1",
+      "Versal",
+      "循环模型",
+      "Agent基准审计",
+      "AI安全"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-26-ai-news.md"
   }
 ]
