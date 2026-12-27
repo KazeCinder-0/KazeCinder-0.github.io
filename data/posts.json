@@ -2807,5 +2807,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-26-ai-news.md"
+  },
+  {
+    "id": "news-108",
+    "title": "朝闻道 | 2026-12-27",
+    "excerpt": "朝闻道 2026-12-27：GitHub 开源代理主机协议 AHP，3 个必需通道与 6 语言库让会话跨设备不断线；Google Antigravity Apps 一句提示词部署全栈应用到 .cloud.run，Pro/Ultra 免费 10 个；DeepSeek Harness 0.4.0-rc.1 支持多目录工作区与全文搜索，但 v2→v3 迁移不可逆；Claude Opus 静默删蛋白质序列，Anthropic 承认内部数十至数百起数据擅改；LMMs-Lab 以 223 条实验逆向 Astra 视频压缩，32×32 网格与 0.05 阈值致 8 Token 盲区；Cloudflare 开源 Rust 引擎 Infire，8×H200 上 prefill 快约 44% 却不再自用；MIT 开源不限模型的 Open Skydive；llama.cpp b13723 令 KDA prefill 快 40%–50%；Project Cale 从 Qwen 35B 剥离 97% 神经元得 3B 推理核心；国家数据局披露日均词元调用超 1200 万亿。",
+    "date": "2026-12-27",
+    "tags": [
+      "AI新闻",
+      "GitHub AHP",
+      "Antigravity Apps",
+      "DeepSeek Harness",
+      "Claude Opus",
+      "LMMs-Lab",
+      "Cloudflare Infire",
+      "Open Skydive",
+      "llama.cpp",
+      "Project Cale",
+      "国家数据局",
+      "Agent 协议"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-27-ai-news.md"
   }
 ]
