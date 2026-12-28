@@ -2832,5 +2832,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-27-ai-news.md"
+  },
+  {
+    "id": "news-109",
+    "title": "朝闻道 | 2026-12-28",
+    "excerpt": "本期聚焦 12-27 09:00—12-28 09:00（北京时间）AI 动态。Perplexity 编码智能体 9 天破 2 万亿 Token，DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 进入免费编排层至 1 月 31 日；Google AI Studio 将向任意编码智能体开放免费部署；Android CLI 补齐 Compose 预览、Crashlytics 崩溃信号与 40 多项技能，并上线三大官方插件。纳德拉要求把智能体视作内部风险、设紧急制动，DeepMind 为 Gemini Carbon/Neon 加装密码分析护栏，Mistral 确认 Vibe 沙盒入侵晚约 50 天才通知。OpenAI 数学仓库 8 篇完整 BSD 手稿仍待形式化，仅弱形式通过 48 项 Lean 核验；BitMiracle 发布实时类脑模型 BBM-0.1；SK 海力士量产 8 层 32GB HBM4E，速率超 16Gbps、能效升逾 20%；川崎重工 CEO 质疑量产线通用人形，赛迪预计我国今年人形机器人产量破 10 万台。",
+    "date": "2026-12-28",
+    "tags": [
+      "AI新闻",
+      "Perplexity",
+      "Google AI Studio",
+      "Android CLI",
+      "Gemini",
+      "Mistral",
+      "OpenAI",
+      "BSD猜想",
+      "HBM4E",
+      "类脑模型",
+      "具身智能",
+      "智能体安全"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-28-ai-news.md"
   }
 ]
