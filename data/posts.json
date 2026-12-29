@@ -2857,5 +2857,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-28-ai-news.md"
+  },
+  {
+    "id": "news-110",
+    "title": "朝闻道 | 2026-12-29",
+    "excerpt": "本期覆盖 12-28 09:00 至 12-29 09:00（北京时间）：Codex Cloud 上线 iPhone/iPad 实时预览，无需配置 Xcode；AWS 开启 Bedrock Managed Agents for OpenAI 四区预览，以 IAM 托管 Codex harness；Kimi K3.2 Flash 公网 API 上线，1M 上下文、5 档推理强度，输入 2 元、输出 8 元、缓存 0.04 元；Artificial Analysis 用 322 题揭同模脚手架差价 47% 并开源 Tokedex 熔断网关；Qwen Code v0.33.1 推出免 Node/Bun 单文件可执行；Claude Desktop Umber Finch 设备检查争议后 20.3155.2 热修移除；中国人工智能法草案 6 章 81 条初审；美国四州诉讼公开七名研究员宣誓证词；原力灵机开源 5B 具身模型 DM1-Flash，178 项真机任务成功率 62.92%；腾讯混元公布 Hypa 与 Hy4-Hypa，双臂仿真成功率 34.0% 升至 64.7%、成本降约 59%。",
+    "date": "2026-12-29",
+    "tags": [
+      "AI新闻",
+      "Codex Cloud",
+      "Bedrock Managed Agents",
+      "Kimi K3.2 Flash",
+      "Tokedex",
+      "Qwen Code",
+      "Claude Desktop",
+      "人工智能法",
+      "DM1-Flash",
+      "Hypa",
+      "具身智能",
+      "AI安全"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-29-ai-news.md"
   }
 ]
