@@ -2882,5 +2882,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-29-ai-news.md"
+  },
+  {
+    "id": "news-111",
+    "title": "朝闻道 | 2026-12-30",
+    "excerpt": "本期覆盖 12-29 09:00—12-30 09:00 的 10 条热点。开发者向：Qwen Code v0.34.0 支持 MCP 断线重连、单轮工具调用上限 1000 次；vLLM-Omni 上线 Cloud TPU 后端，在 TPU v7x 上跑 FLUX、Wan 等；Sand.ai 开源 4800 亿参数 MAGI-2，NVFP4 把峰值显存降 48.4%；面壁按 Apache-2.0 放出 35B-A3B MiniCPM-o 5.5 权重，端侧内存 7.58 GiB；Marlin-4B 以 2.6 GB 跑出 114.9 tok/s。模型与应用：字节 SeedWorld 1.0 Preview 将世界做成可编程 4D 仿真并用于 VLA 训练，智平方开源 AlphaBrain 2.0，仿真平均成功率 46.83%。安全与算力：Google 确认两款 Gemini 4 代码被窃，FBI 介入、权重去向未明；摩尔线程发布 S6000、C256 与 240 EFLOPS 十万卡集群；美国五大 AI CEO 定档 2 月 9 日听证，英国 FCA 与公安部同日划出智能体权限红线。",
+    "date": "2026-12-30",
+    "tags": [
+      "AI新闻",
+      "Qwen Code",
+      "vLLM-Omni",
+      "MAGI-2",
+      "MiniCPM-o 5.5",
+      "SeedWorld",
+      "AlphaBrain 2.0",
+      "Marlin",
+      "摩尔线程",
+      "Gemini代码失窃",
+      "AI监管",
+      "端侧推理"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-30-ai-news.md"
   }
 ]
