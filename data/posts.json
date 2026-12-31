@@ -2907,5 +2907,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2026-12-30-ai-news.md"
+  },
+  {
+    "id": "news-112",
+    "title": "朝闻道 | 2026-12-31",
+    "excerpt": "12 月 30 日 09:00 至 12 月 31 日 09:00 AI 速递：阿里同日发布 Qwen-Image-3.5（Arena 单图编辑 1481 分国产第一、1K 0.08 元/张）与 Qwen-Audio-4 三件套（TTS 双榜全球第一、ASR 153 语种、Live 0.18 元/分钟）；Qwen Code v0.35.0 上线默认关闭的 Swarm 编排与可回滚 SKILL.md，MiniMax Code v0.9.4 开放第三方插件市场并通过 8,520 项测试；月之暗面推出约 20 个 Skills 的「Kimi 生命科学」套件，小米发布 Xiaomi-Robotics-2（RoboCasa365 69.2%、20 小时折叠 3294 个料箱）；SpaceX 被曝秘密用 Claude 约 10 万个编程示例训练 Grok，Anthropic 就 Umber Finch 设备指纹测试致歉并关闭；中国《人工智能法（草案）》6 章 81 条一审后迎来专家解读，加州 AB 1609 要求 2027 年起 15 分钟转人工，开源 Agent 工具链同步密集更新。",
+    "date": "2026-12-31",
+    "tags": [
+      "AI新闻",
+      "朝闻道",
+      "Qwen-Image-3.5",
+      "Qwen-Audio-4",
+      "Qwen Code",
+      "MiniMax Code",
+      "Kimi 生命科学",
+      "Xiaomi-Robotics-2",
+      "SpaceX",
+      "Anthropic",
+      "人工智能法",
+      "AB 1609"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2026-12-31-ai-news.md"
   }
 ]
