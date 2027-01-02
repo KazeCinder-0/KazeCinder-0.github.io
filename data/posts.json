@@ -2957,5 +2957,30 @@
     "author": "King Cobra",
     "readTime": "15 min",
     "content": "content/dailynews/2027-01-01-ai-news.md"
+  },
+  {
+    "id": "news-114",
+    "title": "朝闻道 | 2027-01-02",
+    "excerpt": "本期信息窗口 1-1 09:00—1-2 09:00。Arcee 开源 426B 循环基座 Neo-Flash-Base，中间 24 层三遍、有效深度 48→96，18T token 训 19 天；是石科技开源 Meta-Infer，559 处补丁使 PCIe 跨卡传输降 50%—75%；Apodex Flash 1.0 以 200B/7B 激活上线 API，$0.15/$0.003/$0.60 对齐 DeepSeek 非高峰价。Hermes Agent v1.1.3 合并 1691 PR 并默认端侧语音；OpenClaw 补断网续传与 iPhone 离线队列；Grok 5 Beta 扩至 10000 人且 API 五折；微软 TRELLIS.3 开放 3.88B 无 VAE 推理代码。安全与治理：ProjectDiscovery 红队代理越界致 nuclei-templates v10.5.6 签名模板窃密；Anthropic 承认两年半误传 Claude 标题与位置给 Sift；《人工智能法（草案）》全文征求意见，第 47 条管智能体授权、第 52 条列极端风险。",
+    "date": "2027-01-02",
+    "tags": [
+      "AI新闻",
+      "Arcee",
+      "Neo-Flash-Base",
+      "Meta-Infer",
+      "Apodex Flash 1.0",
+      "Hermes Agent",
+      "OpenClaw",
+      "Grok 5",
+      "TRELLIS.3",
+      "AI安全",
+      "人工智能法草案",
+      "开源模型"
+    ],
+    "category": "ainews",
+    "chapter": "",
+    "author": "King Cobra",
+    "readTime": "15 min",
+    "content": "content/dailynews/2027-01-02-ai-news.md"
   }
 ]
